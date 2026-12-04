@@ -1,5 +1,9 @@
+<script setup lang="ts">
+import './styles/base.css'
+</script>
+
 <template>
-  <main>
-    <h1>포트폴리오</h1>
-  </main>
+  <div class="page">
+    <div class="grid"></div>
+  </div>
 </template>
