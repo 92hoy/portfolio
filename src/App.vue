@@ -5,6 +5,7 @@ import CandleChart from './components/CandleChart.vue'
 import ExperienceList from './components/ExperienceList.vue'
 import MarketMap from './components/MarketMap.vue'
 import SkillTile from './components/SkillTile.vue'
+import ContactTile from './components/ContactTile.vue'
 </script>
 
 <template>
@@ -15,6 +16,7 @@ import SkillTile from './components/SkillTile.vue'
       <ExperienceList class="s7" />
       <MarketMap class="s5" />
       <SkillTile class="s8" />
+      <ContactTile class="s4" />
     </div>
   </div>
 </template>

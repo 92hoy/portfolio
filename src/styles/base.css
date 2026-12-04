@@ -52,3 +52,10 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+@media print {
+  html, body { background: #fff; }
+  .page { padding: 0; }
+  .tile { break-inside: avoid; }
+  .btn, .go { display: none !important; }
+}
