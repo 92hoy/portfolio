@@ -74,6 +74,7 @@ const tiles = computed(() => {
       })
       top += height
     }
+    left += width
   }
   return out
 })
