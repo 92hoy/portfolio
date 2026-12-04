@@ -2,6 +2,7 @@
 import './styles/base.css'
 import HeroTile from './components/HeroTile.vue'
 import CandleChart from './components/CandleChart.vue'
+import MarketMap from './components/MarketMap.vue'
 </script>
 
 <template>
@@ -9,6 +10,7 @@ import CandleChart from './components/CandleChart.vue'
     <div class="grid">
       <HeroTile class="s7" />
       <CandleChart class="s5" />
+      <MarketMap class="s5" />
     </div>
   </div>
 </template>
